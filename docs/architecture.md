@@ -30,13 +30,13 @@ OctoFit Tracker is a three-tier application for a school fitness program. The st
 
 Record your plan here before editing code.
 
-- Presentation tier decision:
+- Presentation tier decision: make sure app is usable on mobile as well as desktop. Make it straightforward to use for a simple human.
 - Logic tier decision:
-- Data tier decision:
-- Activity tracking approach:
-- Team management approach:
-- Leaderboard approach:
-- Workout suggestions approach:
+- Data tier decision: make sure private user data are reachable only for that user. Only expose userID and teamID for other users
+- Activity tracking approach: present user progress in a graph 
+- Team management approach: User can remove him/her self from a team and add themselves to any team but that team membership needs to be accepted by all team members
+- Leaderboard approach: leaderboard shows users with the highest activity as well as users with the highest rise in activity.
+- Workout suggestions approach: 
 
 ## Test plan
 
